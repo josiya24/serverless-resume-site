@@ -3,159 +3,91 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Josiya Jolly | DevOps & Cloud Portfolio</title>
+  <title>Josiya Jolly — Resume</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div class="bg-glow"></div>
-
-  <main class="container">
-    <!-- Hero / Header -->
-    <header class="hero">
-      <div class="hero-top">
-        <span class="status-badge">
-          <span class="dot"></span> Open to DevOps & Cloud Internships
-        </span>
-        <div class="visitor-badge" title="Live count via Cloudflare Workers + KV">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
-            <circle cx="12" cy="12" r="3"></circle>
-          </svg>
-          <span>Views:</span>
-          <strong id="visitor-count">--</strong>
-        </div>
+  <main class="page">
+    <header class="header">
+      <div class="header-top">
+        <h1>Josiya Jolly</h1>
+        <span class="views">views: <strong id="visitor-count">--</strong></span>
       </div>
-
-      <h1>Josiya Jolly</h1>
-      <p class="subtitle">
-        Computer Science & Engineering Student (KTU '28) &bull; Aspiring DevOps & Cloud Engineer
+      <p class="role">B.Tech Computer Science &amp; Engineering (KTU '28) &middot; Palakkad, Kerala</p>
+      <p class="links">
+        <a href="https://github.com/josiya24" target="_blank" rel="noopener">github.com/josiya24</a>
+        <span class="sep">/</span>
+        <a href="https://github.com/josiya24/serverless-resume-site" target="_blank" rel="noopener">source</a>
+        <span class="sep">/</span>
+        <a href="https://github.com/josiya24/devops-production-journey" target="_blank" rel="noopener">devops-production-journey</a>
       </p>
-      <p class="summary">
-        Passionate about Linux administration, infrastructure as code, containerization, and building automated CI/CD pipelines. Currently exploring serverless architectures and cloud-native tooling.
-      </p>
-
-      <div class="hero-actions">
-        <a href="https://github.com/josiya24" target="_blank" rel="noopener" class="btn btn-primary">
-          GitHub Profile
-        </a>
-        <a href="#projects" class="btn btn-secondary">
-          View Projects
-        </a>
-      </div>
     </header>
 
-    <!-- Technical Skills -->
+    <section class="section">
+      <h2>Summary</h2>
+      <p>
+        Computer Science undergraduate focused on Linux systems, containerization, and cloud infrastructure.
+        Experienced with automated CI/CD pipelines, reverse proxies, infrastructure as code, and building practical
+        Python and web applications.
+      </p>
+    </section>
+
+    <section class="section">
+      <h2>Projects</h2>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Serverless Resume Site</h3>
+          <span class="meta">GitHub Actions &middot; Cloudflare Workers &middot; KV</span>
+        </div>
+        <ul>
+          <li>Deployed a static resume site on GitHub Pages with automated CI/CD via GitHub Actions on every push to <code>main</code>.</li>
+          <li>Built a serverless visitor counter API using Cloudflare Workers, Workers KV, and Wrangler CLI with CORS enabled.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>DevOps Production Journey</h3>
+          <span class="meta">Linux &middot; Docker &middot; Terraform</span>
+        </div>
+        <ul>
+          <li>Completed a 6-stage hands-on lab covering UFW firewall rules, Nginx reverse proxying, and <code>systemd</code> services with Bash health-check scripts.</li>
+          <li>Containerized services using Docker and Docker Compose, wired GitHub Actions CI, and provisioned infrastructure with Terraform.</li>
+        </ul>
+      </article>
+    </section>
+
     <section class="section">
       <h2>Technical Stack</h2>
-      <div class="skills-grid">
-        <div class="card skill-card">
-          <h3>DevOps & Infrastructure</h3>
-          <div class="tags">
-            <span>Linux</span>
-            <span>Docker</span>
-            <span>Terraform</span>
-            <span>GitHub Actions</span>
-            <span>Nginx</span>
-            <span>systemd</span>
-            <span>UFW</span>
-          </div>
-        </div>
-        <div class="card skill-card">
-          <h3>Cloud & Serverless</h3>
-          <div class="tags">
-            <span>Cloudflare Workers</span>
-            <span>Workers KV</span>
-            <span>AWS IAM</span>
-            <span>GitHub Pages</span>
-            <span>Wrangler CLI</span>
-          </div>
-        </div>
-        <div class="card skill-card">
-          <h3>Languages & Tools</h3>
-          <div class="tags">
-            <span>Python</span>
-            <span>C</span>
-            <span>Bash</span>
-            <span>JavaScript</span>
-            <span>SQLite</span>
-            <span>Git</span>
-            <span>Wireshark</span>
-          </div>
-        </div>
-      </div>
+      <dl class="skills">
+        <dt>DevOps &amp; Infra</dt>
+        <dd>Linux, Docker, Docker Compose, Terraform, GitHub Actions, Nginx, systemd, UFW, Bash</dd>
+
+        <dt>Cloud &amp; Serverless</dt>
+        <dd>Cloudflare Workers, Workers KV, Wrangler CLI, AWS IAM, GitHub Pages</dd>
+
+        <dt>Languages &amp; Data</dt>
+        <dd>Python, C, JavaScript, HTML/CSS, SQLite, Git, GitHub CLI, Wireshark</dd>
+      </dl>
     </section>
 
-    <!-- Featured Projects -->
-    <section id="projects" class="section">
-      <h2>Featured Projects</h2>
-      <div class="projects-grid">
-        <article class="card project-card">
-          <div class="project-header">
-            <h3>Serverless Resume & Live Visitor Counter</h3>
-            <span class="pill">Live</span>
-          </div>
-          <p>
-            Static resume site hosted on GitHub Pages with automated CI/CD deployment via GitHub Actions and a globally distributed visitor counter powered by Cloudflare Workers and Workers KV.
-          </p>
-          <div class="tags">
-            <span>Cloudflare Workers</span>
-            <span>KV</span>
-            <span>GitHub Actions</span>
-            <span>HTML/CSS/JS</span>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <div class="project-header">
-            <h3>6-Stage DevOps Learning Portfolio</h3>
-            <span class="pill">DevOps</span>
-          </div>
-          <p>
-            Hands-on labs covering UFW firewall hardening, Nginx reverse proxying, systemd services with Bash health-check scripts, Docker containerization, GitHub Actions pipelines, and Terraform provisioning.
-          </p>
-          <div class="tags">
-            <span>Linux</span>
-            <span>Nginx</span>
-            <span>Docker</span>
-            <span>Terraform</span>
-          </div>
-        </article>
-
-        <article class="card project-card">
-          <div class="project-header">
-            <h3>Illegal Waste Dumping Detection System</h3>
-            <span class="pill">Full-Stack</span>
-          </div>
-          <p>
-            GIS-enabled reporting web app built with Python, Streamlit, and SQLite allowing residents to upload geotagged photographs and track dumping hotspots for Panchayat authorities.
-          </p>
-          <div class="tags">
-            <span>Python</span>
-            <span>Streamlit</span>
-            <span>SQLite</span>
-            <span>GIS</span>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- Education -->
     <section class="section">
       <h2>Education</h2>
-      <div class="card edu-card">
-        <div>
-          <h3>B.Tech in Computer Science & Engineering</h3>
-          <p class="muted">Government Engineering College, Sreekrishnapuram &bull; APJ Abdul Kalam Technological University (KTU)</p>
+      <div class="item">
+        <div class="item-head">
+          <h3>B.Tech in Computer Science &amp; Engineering</h3>
+          <span class="meta">Expected 2028</span>
         </div>
-        <span class="edu-year">Expected 2028</span>
+        <p class="sub">Government Engineering College, Sreekrishnapuram &middot; APJ Abdul Kalam Technological University (KTU)</p>
       </div>
     </section>
 
     <footer class="footer">
-      <p>Built by Josiya Jolly &bull; Deployed with GitHub Actions & Cloudflare Workers</p>
+      <span>Built and deployed via GitHub Actions &amp; Cloudflare Workers.</span>
     </footer>
   </main>
 
