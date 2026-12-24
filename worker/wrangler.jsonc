@@ -1,0 +1,11 @@
+{
+  "name": "resume-visitor-counter",
+  "main": "index.js",
+  "compatibility_date": "2026-12-01",
+  "kv_namespaces": [
+    {
+      "binding": "RESUME_COUNTER",
+      "id": "f1b4c02962fc4e4f80df0640ba47ddbd"
+    }
+  ]
+}
